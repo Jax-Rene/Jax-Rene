@@ -34,7 +34,7 @@ Outside of work, I enjoy shipping opinionated, **data-private, single-binary / l
 | **[COMMIT LOG](https://github.com/Jax-Rene/commit-log)** | My self-built personal blog, digital garden, and AI-assisted writing platform running at [blog.jaxrene.dev](https://blog.jaxrene.dev). | `Go` `HTMX` `Tailwind` `Gemini` |
 | **[Mini Atoms](https://github.com/Jax-Rene/mini-atoms)** | AI-driven lightweight app platform that compiles natural language into structured `Spec` definitions and renders live CRUD apps. | `Go` `HTMX` `SQLite` `DeepSeek` |
 | **[Folo Free](https://github.com/Jax-Rene/Folo-Free)** | Single-user, self-hosted fork of Folo RSS reader with local SQLite storage, OPML support, and BYOK AI summaries. | `TypeScript` `SQLite` `Docker` |
-| **[Flink Real-Time Monitor](https://github.com/Jax-Rene/monitor-systam-flink-quickstart)** | Real-time monitoring and alerting pipeline quickstart built with Apache Flink. *(Archive · ★19)* | `Java` `Apache Flink` |
+| **[Flink Real-Time Monitor](https://github.com/Jax-Rene/monitor-system-flink-quickstart)** | Real-time monitoring and alerting pipeline quickstart built with Apache Flink. *(Archive · ★19)* | `Java` `Apache Flink` |
 
 ---
 
